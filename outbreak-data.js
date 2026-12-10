@@ -13,7 +13,7 @@ window.OUTBREAK_DATA = {
       "en": "The main case dashboard remains nationality-based within the MV Hondius event chain; observed-person metrics additionally include inbound medical testing/isolation monitoring counts when quantifiable and source-traceable."
     },
     "externalBenchmarks": {
-      "checkedAt": "2026-12-10T08:51:54+08:00",
+      "checkedAt": "2026-12-11T03:35:34+08:00",
       "items": [
         {
           "id": "elisey-arcgis",
@@ -55,7 +55,7 @@ window.OUTBREAK_DATA = {
             "countriesActive": 7,
             "countriesIndexed": 69,
             "countriesWithSignals30d": 7,
-            "signals30dCountrySum": 12,
+            "signals30dCountrySum": 13,
             "argentinaSignals30d": 3,
             "southAfricaSignals30d": 0
           },
@@ -67,7 +67,7 @@ window.OUTBREAK_DATA = {
         }
       ]
     },
-    "rawSyncAt": "2026-12-10T08:51:55+08:00",
+    "rawSyncAt": "2026-12-11T03:35:35+08:00",
     "dashboardDataDate": "2026-05-28"
   },
   "summary": {
