@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:01:19.043Z",
+  "generatedAt": "2026-12-31T02:36:04.172Z",
   "status": "ok",
   "arcgis": {
     "source": "https://services1.arcgis.com/wb4Og4gH5mvzQAIV/arcgis/rest/services/Tracking_Hantavirus_2026/FeatureServer/1/query?where=1%3D1&outFields=*&f=geojson&returnGeometry=true&orderByFields=CASE_%20ASC&resultRecordCount=500",
@@ -16,17 +16,17 @@
   "hantaflow": {
     "sourceSignals": "https://hantaflow.com/api/signals.json",
     "sourceCountries": "https://hantaflow.com/api/countries.json",
-    "generatedAt": "2026-12-30T22:00:34.235Z",
-    "signalsTotal": 88,
+    "generatedAt": "2026-12-31T02:30:35.977Z",
+    "signalsTotal": 90,
     "countriesActive": 6,
     "countriesIndexed": 69,
     "countriesWithSignals30d": 6,
-    "signals30dCountrySum": 15,
+    "signals30dCountrySum": 12,
     "spotCheck": {
       "AR": {
-        "signals30d": 8,
+        "signals30d": 5,
         "level": "local",
-        "lastSignalAt": "2026-12-30T21:50:01.000Z"
+        "lastSignalAt": "2026-12-30T15:36:46.000Z"
       },
       "ZA": {
         "signals30d": 0,
